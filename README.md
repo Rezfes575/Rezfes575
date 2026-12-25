@@ -1,16 +1,35 @@
-## Hi there 👋
+# Morning, I'm Rezfes575 🎧
 
-<!--
-**Rezfes575/Rezfes575** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught programmer · Ruby
 
-Here are some ideas to get you started:
+I'm a self-taught programmer. Terminal dweller. Writing from Denver.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Quick intro
+
+- 📍 Based in Denver
+- 🎯 Interested in Linux and distributed systems
+- 🌱 Learning Malay and Russian
+
+## Right now
+
+- 📚 Learning C# and SQL
+- 🧪 Exploring automation
+
+## Beyond code
+
+- Never far from bouldering
+- Will happily debate editor themes
+
+## Things I build with
+
+- Java
+- Python & Django
+- C++
+- Bash
+- TypeScript
+
+## Off the clock
+
+- ⚡ I think naming things is the hard part.
+
+_Feel free to reach out if something here resonates._
